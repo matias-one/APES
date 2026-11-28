@@ -656,9 +656,9 @@ footer {
 }
 
 .footer-icon {
-    width: 1em;
-    height: 1em;
-    vertical-align: -0.1em;
+    width: 1.5em;
+    height: 1.5em;
+    vertical-align: -0.25em;
     
     /* Neon orange fill + subtle outer glow */
     filter: brightness(0) saturate(100%) invert(47%) sepia(87%) saturate(3015%) hue-rotate(349deg) brightness(102%) contrast(101%) drop-shadow(0 0 4px #ff5f1f);
