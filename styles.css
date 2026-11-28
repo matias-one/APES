@@ -645,3 +645,21 @@ main {
 
 
 
+
+/*this is the extra i added at the end*/
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px; /* Adjusts spacing between words and the image */
+}
+
+.footer-icon {
+    width: 1em;   /* Matches the font size of the surrounding text (emoji size) */
+    height: 1em;  /* Keeps it proportional */
+    vertical-align: -0.1em; /* Fine-tunes vertical alignment with text */
+    
+    /* If your SVG is black/monochrome and you want to color it bright red: */
+    filter: brightness(0) saturate(100%) invert(19%) sepia(97%) saturate(7493%) hue-rotate(357deg) brightness(98%) contrast(118%);
+}
