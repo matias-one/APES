@@ -656,10 +656,10 @@ footer {
 }
 
 .footer-icon {
-    width: 1em;   /* Matches the font size of the surrounding text (emoji size) */
-    height: 1em;  /* Keeps it proportional */
-    vertical-align: -0.1em; /* Fine-tunes vertical alignment with text */
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.1em;
     
-    /* If your SVG is black/monochrome and you want to color it bright red: */
-    filter: brightness(0) saturate(100%) invert(19%) sepia(97%) saturate(7493%) hue-rotate(357deg) brightness(98%) contrast(118%);
+    /* Neon orange fill + subtle outer glow */
+    filter: brightness(0) saturate(100%) invert(47%) sepia(87%) saturate(3015%) hue-rotate(349deg) brightness(102%) contrast(101%) drop-shadow(0 0 4px #ff5f1f);
 }
