@@ -663,3 +663,16 @@ footer {
     /* Neon orange fill + subtle outer glow */
     filter: brightness(0) saturate(100%) invert(47%) sepia(87%) saturate(3015%) hue-rotate(349deg) brightness(102%) contrast(101%) drop-shadow(0 0 4px #ff5f1f);
 }
+
+
+
+.topbar-icon {
+    width: 56px;
+    height: 56px;
+  /*  vertical-align: -0.25em;  */
+    
+    /* Neon orange fill + subtle outer glow */
+    filter: brightness(0) saturate(100%) invert(47%) sepia(87%) saturate(3015%) hue-rotate(349deg) brightness(102%) contrast(101%) drop-shadow(0 0 4px #ff5f1f);
+}
+
+
